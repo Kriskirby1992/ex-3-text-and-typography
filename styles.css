@@ -1,0 +1,16 @@
+html {
+    background-color: rgb(213, 255, 151);
+    color: rgb(0, 73, 0);
+    font-family: "SN Pro", sans-serif;
+}
+
+.site-id {
+    font-size: 80px;
+    line-height: 0.8;
+    color: crimson;
+    font-family: "Outfit", sans-serif;
+}
+
+.contact {
+    text-align: right;
+}
